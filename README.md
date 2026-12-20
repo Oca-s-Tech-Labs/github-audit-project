@@ -137,9 +137,6 @@ Note that this is a conceptual diagram, not an exact execution sequence. Each sc
 
 ## Step 11. Document the project directory structure
 
-Add:
-
-```markdown
 ## Project Structure
 
 ```text
