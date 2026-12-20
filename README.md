@@ -128,3 +128,38 @@ to perform their individual tasks.
           |
           |
       GitHub REST API
+
+
+
+The diagram gives visitors a quick understanding of the project.
+
+Note that this is a conceptual diagram, not an exact execution sequence. Each script can be executed independently.
+
+## Step 11. Document the project directory structure
+
+Add:
+
+```markdown
+## Project Structure
+
+```text
+github-audit-project/
+│
+├── README.md
+│
+├── common.sh
+├── collaborator_audit.sh
+├── permission_audit.sh
+├── repository_inventory.sh
+├── security_audit.sh
+├── access_management.sh
+│
+├── docs/
+│   ├── installation.md
+│   ├── usage.md
+│   ├── security.md
+│   └── screenshots/
+│
+├── .gitignore
+│
+└── LICENSE
