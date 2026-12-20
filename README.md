@@ -108,7 +108,7 @@ authentication checks and reusable functions.
 The remaining five scripts use these shared functions
 to perform their individual tasks.
 
-```text
+`
                  GitHub Repository
                          |
                          |
@@ -137,12 +137,10 @@ Note that this is a conceptual diagram, not an exact execution sequence. Each sc
 
 ## Step 11. Document the project directory structure
 
-Add:
 
-```markdown
 ## Project Structure
 
-```text
+
 github-audit-project/
 │
 ├── README.md
@@ -167,15 +165,6 @@ github-audit-project/
 
 
 
-
-
-This helps other engineers understand where to find things.
-
-## Step 12. Add the installation section
-
-Add this to the README:
-
-```markdown
 ## Prerequisites
 
 Before running the project, make sure you have:
