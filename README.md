@@ -108,7 +108,7 @@ authentication checks and reusable functions.
 The remaining five scripts use these shared functions
 to perform their individual tasks.
 
-`
+```text
                  GitHub Repository
                          |
                          |
@@ -128,56 +128,3 @@ to perform their individual tasks.
           |
           |
       GitHub REST API
-
-
-
-The diagram gives visitors a quick understanding of the project.
-
-Note that this is a conceptual diagram, not an exact execution sequence. Each script can be executed independently.
-
-## Step 11. Document the project directory structure
-
-
-## Project Structure
-
-
-github-audit-project/
-│
-├── README.md
-│
-├── common.sh
-├── collaborator_audit.sh
-├── permission_audit.sh
-├── repository_inventory.sh
-├── security_audit.sh
-├── access_management.sh
-│
-├── docs/
-│   ├── installation.md
-│   ├── usage.md
-│   ├── security.md
-│   └── screenshots/
-│
-├── .gitignore
-│
-└── LICENSE
-
-
-
-
-## Prerequisites
-
-Before running the project, make sure you have:
-
-- Ubuntu Linux
-- Bash
-- GitHub CLI
-- jq
-- Git
-
-## Installation
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/ORGANIZATION_NAME/REPOSITORY_NAME.git
