@@ -131,13 +131,8 @@ to perform their individual tasks.
 
 
 
-The diagram gives visitors a quick understanding of the project.
 
-Note that this is a conceptual diagram, not an exact execution sequence. Each script can be executed independently.
-
-## Step 11. Document the project directory structure
-
-## Project Structure
+### Project Structure
 
 ```text
 github-audit-project/
