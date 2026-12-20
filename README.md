@@ -167,3 +167,26 @@ Before running the project, make sure you have:
 - GitHub CLI
 - jq
 - Git
+
+
+## Installation
+
+### 1. Clone the repository
+
+git clone https://github.com/Oca-s-Tech-Labs/github-devops-audit.git
+
+### 2. Navigate into the project directory
+
+ccd github-devops-audit
+
+### 3. Make the scripts executable
+
+chmod +x *.sh
+
+### 4. Authenticate with GitHub CLI
+
+gh auth login
+
+### 5. Verify authentication
+
+gh auth status
