@@ -130,10 +130,10 @@ to perform their individual tasks.
       GitHub REST API
 
 
-```markdown
+```
 ## Project Structure
 
-```text
+```
 github-audit-project/
 │
 ├── README.md
