@@ -130,9 +130,8 @@ to perform their individual tasks.
       GitHub REST API
 
 
-
-
-### Project Structure
+```markdown
+## Project Structure
 
 ```text
 github-audit-project/
