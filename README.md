@@ -154,3 +154,16 @@ github-audit-project/
 ├── .gitignore
 │
 └── LICENSE
+
+
+
+```
+## Prerequisites
+
+Before running the project, make sure you have:
+
+- Ubuntu Linux
+- Bash
+- GitHub CLI
+- jq
+- Git
