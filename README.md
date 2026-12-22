@@ -173,11 +173,11 @@ Before running the project, make sure you have:
 
 ### 1. Clone the repository
 
-git clone https://github.com/Oca-s-Tech-Labs/github-devops-audit.git
+git clone https://github.com/Oca-s-Tech-Labs/github-audit-project.git
 
 ### 2. Navigate into the project directory
 
-ccd github-devops-audit
+ccd github-audit-project
 
 ### 3. Make the scripts executable
 
