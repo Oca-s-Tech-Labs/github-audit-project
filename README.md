@@ -1,4 +1,4 @@
-# github-devops-audit
+# github-audit-project
 
 # GitHub Repository Management and Security Audit Using Bash
 
