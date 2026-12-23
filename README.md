@@ -1,5 +1,3 @@
-# github-audit-project
-
 # GitHub Repository Management and Security Audit Using Bash
 
 ## Project Overview
@@ -34,6 +32,7 @@ The main objectives of this project are:
 - Automate collaborator access management.
 - Improve operational visibility through audit logging.
 - Practise Bash scripting and GitHub REST API integration.
+
 
 ## Technologies Used
 
@@ -128,12 +127,16 @@ to perform their individual tasks.
           |
           |
       GitHub REST API
-
-
 ```
+
+The diagram gives visitors a quick understanding of the project.
+
+Note that this is a conceptual diagram, not an exact execution sequence. Each script can be executed independently.
+
+
 ## Project Structure
 
-```
+```text
 github-audit-project/
 │
 ├── README.md
@@ -154,10 +157,9 @@ github-audit-project/
 ├── .gitignore
 │
 └── LICENSE
-
-
-
 ```
+
+
 ## Prerequisites
 
 Before running the project, make sure you have:
@@ -168,25 +170,178 @@ Before running the project, make sure you have:
 - jq
 - Git
 
-
 ## Installation
 
 ### 1. Clone the repository
 
-git clone https://github.com/Oca-s-Tech-Labs/github-audit-project.git
+```bash
+git clone https://github.com/ORGANIZATION_NAME/REPOSITORY_NAME.git
+```
 
-### 2. Navigate into the project directory
+### 2. Enter the project directory
 
-ccd github-audit-project
+```bash
+cd REPOSITORY_NAME
+```
 
-### 3. Make the scripts executable
+### 3. Install dependencies
 
-chmod +x *.sh
+```bash
+sudo apt update
 
-### 4. Authenticate with GitHub CLI
+sudo apt install gh jq git -y
+```
 
+### 4. Authenticate with GitHub
+
+```bash
 gh auth login
+```
+
+Follow the authentication instructions.
 
 ### 5. Verify authentication
 
+```bash
 gh auth status
+```
+
+### 6. Configure repository details
+
+Open common.sh:
+
+```bash
+nano common.sh
+```
+
+Update the repository owner and repository name using the configuration format already defined in the script.
+
+Replace the placeholders with the correct repository details.
+
+
+## Usage
+
+Make the scripts executable:
+
+```bash
+chmod +x *.sh
+```
+
+Validate Bash syntax:
+
+```bash
+for script in *.sh; do
+    bash -n "$script" || exit 1
+done
+```
+
+### Run Collaborator Audit
+
+```bash
+./collaborator_audit.sh
+```
+
+### Run Permission Audit
+
+```bash
+./permission_audit.sh
+```
+
+### Run Repository Inventory
+
+```bash
+./repository_inventory.sh
+```
+
+### Run Security Audit
+
+```bash
+./security_audit.sh
+```
+
+### Run Access Management
+
+```bash
+./access_management.sh
+```
+
+The access-management script provides options
+to add or remove repository collaborators.
+
+
+## Security Considerations
+
+- Authenticate using GitHub CLI.
+- Grant only the permissions required for the intended operations.
+- Review permission selections before adding collaborators.
+- Test access-management operations on a test repository first.
+- Never upload Personal Access Tokens or other credentials.
+- Do not commit sensitive audit logs.
+- Review inherited organization and team permissions.
+- Keep GitHub CLI and dependencies updated.
+
+The project provides basic operational safeguards.
+It is not a replacement for enterprise identity
+and access-management controls.
+
+
+## Known Limitations
+
+- Repository access may be inherited through organization
+  membership, teams or other permission sources.
+- Removing direct collaborator access does not necessarily
+  remove all access to an organization repository.
+- Security feature availability depends on GitHub plans,
+  permissions and organizational policies.
+- The audit log is stored locally and is not tamper-proof.
+- The scripts have not been independently validated
+  against every GitHub repository configuration.
+
+Further testing and improvements are required before
+production deployment.
+
+
+## Screenshots
+
+Screenshots of successful project executions
+will be added here.
+
+The screenshots demonstrate:
+
+- Collaborator audit results
+- Permission audit results
+- Repository inventory
+- Security audit results
+- Access-management operations
+
+
+## Learning Outcomes
+
+This project demonstrates practical experience with:
+
+- Linux administration
+- Bash scripting
+- GitHub CLI
+- REST API integration
+- JSON processing
+- Repository access management
+- Security configuration auditing
+- Error handling
+- Operational logging
+
+## Project Status
+
+Learning and portfolio project.
+
+## Disclaimer
+
+This project is intended for educational and
+portfolio purposes. Test all operations before
+using them on important repositories.
+
+
+## Author
+
+GitHub: https://github.com/I-Am-Oluwabukolami
+
+LinkedIn: https://www.linkedin.com/in/oluwabukolamiagboola
